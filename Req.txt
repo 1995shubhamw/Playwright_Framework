@@ -1,0 +1,24 @@
+/*
+
+framework should be simple and easy to understadning
+Reusability should be achive
+it should be more flexible and more maintainable
+downloaded opencart 
+XAMPP for running
+configure application into loccalhost
+create folder structure add dependencies
+install playwright-npm init playwright@latest
+1.3 Install Additional Packages
+
+npm install csv-parse
+npm install xlsx
+npm install -D allure-playwright
+npm install @faker-js/faker
+edit playwright.config.ts as per req
+
+
+
+I
+
+
+*/
